@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Barlow Semi Condensed', sans-serif;
+  background-color: #edf2f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+  gap: 24px 30px;
+  max-width: 1110px;
+  width: 100%;
+}
+
+.card {
+  border-radius: 8px;
+  padding: 26px 32px 32px;
+  box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+
+.card-purple {
+  grid-column: 1 / 3;
+  background-color: #733fc8;
+  color: #ffffff;
+}
+
+.card-gray {
+  grid-column: 3 / 4;
+  background-color: #48556a;
+  color: #ffffff;
+}
+
+.card-tall {
+  grid-column: 4 / 5;
+  grid-row: 1 / 3;
+}
+
+.card-white {
+  background-color: #ffffff;
+  color: #48556a;
+}
+
+.card-dark {
+  grid-column: 2 / 4;
+  background-color: #19202d;
+  color: #ffffff;
+}
+
+
+.quote-mark {
+  position: absolute;
+  top: -35px;
+  right: 75px;
+  font-size: 240px;
+  line-height: 1;
+  color: #a775f1;
+  font-family: Georgia, serif;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 1;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #cfcfcf; 
+}
+
+.avatar-purple {
+  border: 2px solid #a775f1;
+}
+
+.user-name {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 13px;
+  margin-bottom: 4px;
+}
+
+.user-status {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 11px;
+  opacity: 0.5;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.card-text {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  opacity: 0.7;
+  position: relative;
+  z-index: 1;
+}
+
+
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card-purple,
+  .card-gray,
+  .card-tall,
+  .card-white,
+  .card-dark {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .quote-mark {
+    right: 24px;
+  }
+}
